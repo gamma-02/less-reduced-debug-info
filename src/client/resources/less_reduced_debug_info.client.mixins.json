@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.gamma_02.less_reduced_debug_info.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EnableChunkBorderRendering",
+    "EnableHitboxRendering"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "less_reduced_debug_info",
+  "version": "${version}",
+  "name": "Less Reduced Debug Info",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/less_reduced_debug_info/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "net.gamma_02.less_reduced_debug_info.client.LessReducedDebugInfoClient"
+    ],
+    "main": [
+      "net.gamma_02.less_reduced_debug_info.LessReducedDebugInfo"
+    ]
+  },
+  "mixins": [
+    "less_reduced_debug_info.mixins.json",
+    {
+      "config": "less_reduced_debug_info.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
